@@ -15,15 +15,15 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Étudiant 1 : RANAIVOMAMPIANINA Mitantsoa | |
+| Étudiant 1 : ETU004635 | |
+| Étudiant 1 : mitantsoaharison-ship-it | |
+| Étudiant 2 : JOELINIRINA Dylan | |
+| Étudiant 2 : ETU004870 | |
+| Étudiant 2 : joelinirinadylan-ai | |
+| SGBD choisi (MySQL ou PostgreSQL) MySQL | |
+| Lien du dépôt Git | https://github.com/mitantsoaharison-ship-it/EXAMEN-WEB-d-cembre2026 |
+| Date de dernière mise à jour | 14-12-2026 |
 
 ## Avancement global
 
@@ -45,9 +45,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | Mitantsoa | Fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mitantsoa / Dylan | Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Mitantsoa | Fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |

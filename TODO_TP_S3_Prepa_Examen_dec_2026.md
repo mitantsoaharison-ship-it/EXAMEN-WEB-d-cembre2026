@@ -49,7 +49,7 @@
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mitantsoa / Dylan | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Mitantsoa | Fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [ ] | Répartition des tâches entre les deux membres du binôme |Mitantsoa / Dylan | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données

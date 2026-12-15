@@ -57,7 +57,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitantsoa | Fait | |
-| [X] | Modèle conceptuel de données (MCD) dessiné | Dylan | En cours | |
+| [X] | Modèle conceptuel de données (MCD) dessiné | Dylan | Fait | |
 | [x] | Modèle logique de données (MLD) rédigé | Mitantsoa | Fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Mitantsoa | Fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Mitantsoa | Fait | |
@@ -82,10 +82,10 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [] | Formulaire de saisie : date et heure de début | Dylan | À faire | |
-| [] | Formulaire de saisie : date et heure de fin | Dylan | À faire | |
-| [] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Dylan | À faire | |
-| [] | Formulaire de saisie : montant du carburant | Dylan | À faire | |
+| [X] | Formulaire de saisie : date et heure de début | Dylan | À faire | |
+| [X] | Formulaire de saisie : date et heure de fin | Dylan | À faire | |
+| [X] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Dylan | À faire | |
+| [X] | Formulaire de saisie : montant du carburant | Dylan | À faire | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité

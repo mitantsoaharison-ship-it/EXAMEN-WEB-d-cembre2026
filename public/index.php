@@ -1,34 +1,26 @@
 <?php
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
+
+use flight\database\SimplePdo;
 
 require __DIR__ . '/../vendor/autoload.php';
 
 $config = require __DIR__ . '/../app/config/config.php';
 
 session_start();
-try {
 
-    $config_db = $config['database'];
+Flight::register('db', \flight\database\SimplePdo::class, [
+    $config['db_dsn'],
+    $config['db_user'],
+    $config['db_password']
+], function (SimplePdo $pdo) {
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC); 
+});
 
-    $pdo = new PDO(
-        "mysql:host={$config_db['host']};dbname={$config_db['dbname']};charset=utf8mb4",
-        $config_db['user'],
-        $config_db['password']
-    );
-
-    Flight::set('db', $pdo);
-
-    echo "Connexion réussie !";
-
-} catch (PDOException $e) {
-
-    die("Erreur de connexion : " . $e->getMessage());
-
-}
-// Flight::set('flight.views.path', $config['views_path']);
+Flight::set('flight.views.path', $config['views_path']);
 
 require __DIR__ . '/../app/config/routes.php';
+
+Flight::set('flight.debug', true);
 
 Flight::start();

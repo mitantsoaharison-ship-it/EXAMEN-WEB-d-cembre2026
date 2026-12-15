@@ -1,4 +1,4 @@
 <?php
+    use App\Controllers\Controller;
 
-// Flight::
-
+    Flight::route('GET /tournee/@action=s', [Controller::class, 'showForm']);

@@ -78,7 +78,7 @@ CREATE TABLE IF NOT EXISTS zones (
 );
 
 CREATE TABLE distances (
-    id        INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    id        INT AUTO_INCREMENT PRIMARY KEY,
     depot_id  INT NOT NULL,
     zone_id   INT NOT NULL,
     distance  FLOAT NOT NULL, 
@@ -87,7 +87,7 @@ CREATE TABLE distances (
 );
 
 CREATE TABLE tournees (
-    id          INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    id          INT AUTO_INCREMENT PRIMARY KEY,
     date_debut  DATETIME NOT NULL,
     date_fin    DATETIME,
     livreur_id  INT NOT NULL,
@@ -101,4 +101,13 @@ CREATE TABLE tournees (
     CONSTRAINT fk_tour_depot   FOREIGN KEY (depot_id)   REFERENCES depots(id),
     CONSTRAINT fk_tour_zone    FOREIGN KEY (zone_id)    REFERENCES zones(id),
     CONSTRAINT ck_tour_dates   CHECK (date_fin IS NULL OR date_fin >= date_debut)
+);
+
+CREATE TABLE pannes_moto (
+    id          INT AUTO_INCREMENT PRIMARY KEY,
+    moto_id     INT NOT NULL,
+    date_debut  TIMESTAMP NOT NULL,
+    date_fin    TIMESTAMP,
+    CONSTRAINT fk_panne_moto  FOREIGN KEY (moto_id) REFERENCES motos(id),
+    CONSTRAINT ck_panne_dates CHECK (date_fin IS NULL OR date_fin >= date_debut)
 );

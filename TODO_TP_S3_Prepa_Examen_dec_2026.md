@@ -62,7 +62,7 @@
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Mitantsoa | Fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Mitantsoa | Fait | |
 | [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Mitantsoa | Fait | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x] | Table des pannes de moto (date de début, date de fin) | Mitantsoa | Fait | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.

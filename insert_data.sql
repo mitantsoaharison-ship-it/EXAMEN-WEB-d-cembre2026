@@ -10,3 +10,22 @@ INSERT INTO livreurs (nom) VALUES
 ("livreur 3"),
 ("livreur 4");
 
+INSERT INTO depots (nom) VALUES
+("depot 1"),
+("depot 2");
+
+INSERT INTO zones (nom) VALUES
+("Analakely"),
+("Ivandry"),
+("Cnaps"),
+("Andoharanofotsy");
+
+INSERT INTO distances (depot_id, zone_id, distance) VALUES 
+(1, 1, 7.0),
+(1, 2, 10.0),
+(1, 3, 12.0),
+(1, 4, 15.0),
+(2, 1, 15.0),
+(2, 2, 10.0),
+(2, 3, 5.0),
+(2, 4, 8.0);

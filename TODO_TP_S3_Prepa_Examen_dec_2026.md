@@ -23,7 +23,7 @@
 | Étudiant 2 : joelinirinadylan-ai | |
 | SGBD choisi (MySQL ou PostgreSQL) MySQL | |
 | Lien du dépôt Git | https://github.com/mitantsoaharison-ship-it/EXAMEN-WEB-d-cembre2026 |
-| Date de dernière mise à jour | 14-12-2026 |
+| Date de dernière mise à jour | 15-12-2026 |
 
 ## Avancement global
 
@@ -59,7 +59,7 @@
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitantsoa | Fait | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [x] | Modèle logique de données (MLD) rédigé | Mitantsoa | Fait | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Mitantsoa | Fait | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |

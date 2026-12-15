@@ -29,8 +29,8 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
+| 0. Préparation | 6 / 6 |
+| 1. Conception de la base | 7 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -71,7 +71,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | Mitantsoa | En cours | |
+| [x] | Script `insert_data.sql` créé | Mitantsoa | Fait | |
 | [ ] | Au moins 4 motos et 4 livreurs | Mitantsoa | En cours | |
 | [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Mitantsoa | En cours | |
 | [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Mitantsoa | En cours | |

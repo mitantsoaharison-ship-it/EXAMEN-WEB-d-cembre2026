@@ -57,7 +57,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitantsoa | Fait | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | Dylan | En cours | |
+| [X] | Modèle conceptuel de données (MCD) dessiné | Dylan | En cours | |
 | [x] | Modèle logique de données (MLD) rédigé | Mitantsoa | Fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Mitantsoa | Fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Mitantsoa | Fait | |

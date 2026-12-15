@@ -76,3 +76,11 @@ CREATE TABLE IF NOT EXISTS zones (
     nom VARCHAR(100) NOT NULL
 );
 
+CREATE TABLE distances (
+    id        INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    depot_id  INT NOT NULL,
+    zone_id   INT NOT NULL,
+    distance  FLOAT NOT NULL, 
+    CONSTRAINT fk_dist_depot FOREIGN KEY (depot_id) REFERENCES depots(id),
+    CONSTRAINT fk_dist_zone  FOREIGN KEY (zone_id)  REFERENCES zones(id)
+);

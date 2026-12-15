@@ -77,7 +77,7 @@ CREATE TABLE IF NOT EXISTS zones (
     nom VARCHAR(100) NOT NULL
 );
 
-CREATE TABLE distances (
+CREATE TABLE IF NOT EXISTS distances (
     id        INT AUTO_INCREMENT PRIMARY KEY,
     depot_id  INT NOT NULL,
     zone_id   INT NOT NULL,
@@ -86,7 +86,7 @@ CREATE TABLE distances (
     CONSTRAINT fk_dist_zone  FOREIGN KEY (zone_id)  REFERENCES zones(id)
 );
 
-CREATE TABLE tournees (
+CREATE TABLE IF NOT EXISTS tournees (
     id          INT AUTO_INCREMENT PRIMARY KEY,
     date_debut  DATETIME NOT NULL,
     date_fin    DATETIME,
@@ -103,11 +103,11 @@ CREATE TABLE tournees (
     CONSTRAINT ck_tour_dates   CHECK (date_fin IS NULL OR date_fin >= date_debut)
 );
 
-CREATE TABLE pannes_moto (
+CREATE TABLE IF NOT EXISTS pannes_moto (
     id          INT AUTO_INCREMENT PRIMARY KEY,
     moto_id     INT NOT NULL,
-    date_debut  TIMESTAMP NOT NULL,
-    date_fin    TIMESTAMP,
+    date_debut  DATETIME NOT NULL,
+    date_fin    DATETIME,
     CONSTRAINT fk_panne_moto  FOREIGN KEY (moto_id) REFERENCES motos(id),
     CONSTRAINT ck_panne_dates CHECK (date_fin IS NULL OR date_fin >= date_debut)
 );

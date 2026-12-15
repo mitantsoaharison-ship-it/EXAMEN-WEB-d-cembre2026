@@ -45,12 +45,12 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | Mitantsoa | Fait | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mitantsoa / Dylan | Fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Mitantsoa | Fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme |Mitantsoa / Dylan | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [X] | Dépôt Git créé et partagé avec l'enseignant | Mitantsoa | Fait | |
+| [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mitantsoa / Dylan | Fait | |
+| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Mitantsoa | Fait | |
+| [X] | Connexion à la base configurée et testée | Mitantsoa | À faire | |
+| [X] | Répartition des tâches entre les deux membres du binôme |Mitantsoa / Dylan | À faire | |
+| [X] | Lecture complète du sujet et liste des questions au besoin | Dylan / Mitantsoa | À faire | |
 
 ## 1. Conception de la base de données
 
@@ -82,10 +82,10 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
+| [] | Formulaire de saisie : date et heure de début | Dylan | À faire | |
+| [] | Formulaire de saisie : date et heure de fin | Dylan | À faire | |
+| [] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Dylan | À faire | |
+| [] | Formulaire de saisie : montant du carburant | Dylan | À faire | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité

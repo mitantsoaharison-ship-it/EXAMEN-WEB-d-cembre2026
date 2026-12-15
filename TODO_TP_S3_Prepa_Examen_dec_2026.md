@@ -73,8 +73,8 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 |---|---|---|---|---|
 | [x] | Script `insert_data.sql` créé | Mitantsoa | Fait | |
 | [x] | Au moins 4 motos et 4 livreurs | Mitantsoa | Fait | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Mitantsoa | En cours | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Mitantsoa | En cours | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Mitantsoa | Fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Mitantsoa | Fait | |
 | [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Mitantsoa | En cours | |
 | [ ] | Pannes insérées, dont une qui chevauche deux mois | Mitantsoa | En cours | |
 

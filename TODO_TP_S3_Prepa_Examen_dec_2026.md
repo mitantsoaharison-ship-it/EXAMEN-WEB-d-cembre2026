@@ -57,11 +57,11 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitantsoa | Fait | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
+| [ ] | Modèle conceptuel de données (MCD) dessiné | Dylan | En cours | |
 | [x] | Modèle logique de données (MLD) rédigé | Mitantsoa | Fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Mitantsoa | Fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Mitantsoa | Fait | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Mitantsoa | Fait | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 

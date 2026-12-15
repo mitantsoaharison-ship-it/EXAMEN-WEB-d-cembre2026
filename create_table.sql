@@ -5,6 +5,7 @@
     Chaque moto doit avoir un minimum de recette à aller chercher par jour 
     Une moto ne peut pas être utiliser par deux personnes au cours de deux tournées le même jour
     Un livreur ne peut pas effectuer plus de x livraisons par jour
+    La date de début doit être inférieur ou égal à la date de fin
     
 
     ===Livreurs===
@@ -83,4 +84,21 @@ CREATE TABLE distances (
     distance  FLOAT NOT NULL, 
     CONSTRAINT fk_dist_depot FOREIGN KEY (depot_id) REFERENCES depots(id),
     CONSTRAINT fk_dist_zone  FOREIGN KEY (zone_id)  REFERENCES zones(id)
+);
+
+CREATE TABLE tournees (
+    id          INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    date_debut  DATETIME NOT NULL,
+    date_fin    DATETIME,
+    livreur_id  INT NOT NULL,
+    moto_id     INT NOT NULL,
+    recette     FLOAT,
+    carburant   FLOAT,
+    depot_id    INT NOT NULL,
+    zone_id     INT NOT NULL,
+    CONSTRAINT fk_tour_livreur FOREIGN KEY (livreur_id) REFERENCES livreurs(id),
+    CONSTRAINT fk_tour_moto    FOREIGN KEY (moto_id)    REFERENCES motos(id),
+    CONSTRAINT fk_tour_depot   FOREIGN KEY (depot_id)   REFERENCES depots(id),
+    CONSTRAINT fk_tour_zone    FOREIGN KEY (zone_id)    REFERENCES zones(id),
+    CONSTRAINT ck_tour_dates   CHECK (date_fin IS NULL OR date_fin >= date_debut)
 );

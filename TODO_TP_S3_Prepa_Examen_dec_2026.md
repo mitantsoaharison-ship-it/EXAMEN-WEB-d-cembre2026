@@ -48,15 +48,15 @@
 | [X] | Dépôt Git créé et partagé avec l'enseignant | Mitantsoa | Fait | |
 | [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Mitantsoa / Dylan | Fait | |
 | [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Mitantsoa | Fait | |
-| [X] | Connexion à la base configurée et testée | Mitantsoa | À faire | |
-| [X] | Répartition des tâches entre les deux membres du binôme |Mitantsoa / Dylan | À faire | |
-| [X] | Lecture complète du sujet et liste des questions au besoin | Dylan / Mitantsoa | À faire | |
+| [X] | Connexion à la base configurée et testée | Mitantsoa | Fait | |
+| [X] | Répartition des tâches entre les deux membres du binôme |Mitantsoa / Dylan | Fait | |
+| [X] | Lecture complète du sujet et liste des questions au besoin | Dylan / Mitantsoa | Fait | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitantsoa | Fait | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
